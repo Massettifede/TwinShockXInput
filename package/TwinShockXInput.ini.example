@@ -1,0 +1,13 @@
+; Copy this file to TwinShockXInput.ini (same folder) to change settings, then restart the program.
+; If you already have a TwinShockXInput.ini from 1.4, copy it here: all its values still apply.
+; Calibrate_Rumble.bat creates/updates the min_large value for you.
+ports=2
+deadzone=0.15
+; weakest drive value (0-255) at which each motor visibly turns; game effects are rescaled to start there
+min_large=0
+min_small=0
+; small motor is on/off: a game value >= small_on switches it on at full strength. 0 = variable (old)
+small_on=1
+swap_motors=0
+; 1 = set HidHide up automatically (one administrator prompt per adapter/folder); 0 = never touch HidHide
+auto_hidhide=1

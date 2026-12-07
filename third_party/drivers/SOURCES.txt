@@ -1,0 +1,27 @@
+Bundled third-party installers (unmodified, as published by their authors)
+===========================================================================
+These two programs are NOT part of TwinShockXInput. They are separate drivers by Nefarius Software Solutions.
+They are included only so the package works offline. Each installer is exactly the file published on the
+project's GitHub Releases page; its SHA-256 matches the hash in Microsoft's winget package manifest.
+
+1) ViGEmBus 1.22.0 - virtual game controller driver (creates the virtual Xbox 360 pad)
+   File:     ViGEmBus_1.22.0_x64_x86_arm64.exe
+   SHA-256:  89220a7865076b342892f98865f3499fb7c4cfd673159e89d352c360fd014c6a
+   Source:   https://github.com/nefarius/ViGEmBus
+   Release:  https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0
+   License:  BSD 3-Clause (ViGEmBus_LICENSE.txt in this folder)
+   Winget:   https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/ViGEm/ViGEmBus/1.22.0
+   Note:     the upstream project is archived (retired in 2023); this is its final release.
+
+2) HidHide 1.5.230 - hides the raw adapter from games and Steam
+   File:     HidHide_1.5.230_x64.exe
+   SHA-256:  f4bbbcb82e6258641b887c74bc81c4c5f66e4aa811808dfc304347687b7605f6
+   Source:   https://github.com/nefarius/HidHide
+   Release:  https://github.com/nefarius/HidHide/releases/tag/v1.5.230.0
+   License:  MIT (HidHide_LICENSE.txt in this folder)
+   Winget:   https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Nefarius/HidHide/1.5.230
+
+Check a file yourself (PowerShell):  Get-FileHash .\HidHide_1.5.230_x64.exe -Algorithm SHA256
+Both installers need administrator rights and are installed silently by Install_Requirements.bat with
+"/exenoui /qn /norestart" (the silent switches listed in the winget manifests). A restart may be required.
+To remove them later use Windows Settings -> Apps -> Installed apps.
