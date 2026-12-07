@@ -15,9 +15,8 @@ PS pad -> adapter -> raw HID reports -> TwinShockXInput -> ViGEmBus virtual Xbox
 ```
 
 ## Status
-Developed and tested by one person on **one adapter, one PC (Windows 11)**: works in Steam, joy.cpl and an SDL3 game
-(CTR RetroFueled), with rumble; both controller ports were seen working. Treat it as a hobby tool. Reports from
-other adapters are very welcome (see `docs/HARDWARE.md`).
+Works in Steam, joy.cpl and SDL3 games (tested with the port of CTR NitroFueled), with rumble; both controller ports were seen working. 
+Treat it as a hobby tool. Reports from other adapters are very welcome (see `docs/HARDWARE.md`).
 
 ## Install (Windows 10/11, 64-bit)
 1. Download a zip from **Releases** and check it against `SHA256SUMS.txt`. Unzip it somewhere permanent
